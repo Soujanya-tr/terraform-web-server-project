@@ -21,19 +21,6 @@ The purpose of this project is to demonstrate core Terraform concepts for interv
 - SSH access using an AWS key pair
 - Terraform workspace support
 
-## Architecture
-
-```text
-User Browser
-    |
-    | HTTP Port 80
-    v
-AWS EC2 Instance
-    |
-    | Apache Web Server
-    v
-Simple HTML Page
-
 Terraform Concepts Used
 Provider
 The AWS provider is used to create and manage AWS resources.
@@ -73,3 +60,18 @@ Terraform installed
 AWS CLI configured
 Existing AWS EC2 key pair
 Required IAM permissions for EC2
+
+## Architecture
+
+```text
+User Browser
+    |
+    | HTTP Port 80
+    v
+AWS EC2 Instance
+    |
+    | Apache Web Server
+    v
+Simple HTML Page
+
+
